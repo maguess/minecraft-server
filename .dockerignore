@@ -1,0 +1,16 @@
+
+.git
+.gitignore
+.idea/
+
+*venv
+*.env
+.env.example
+data
+client
+
+*.md
+LICENSE
+
+*.github
+*.gitlab

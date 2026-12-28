@@ -22,3 +22,19 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+#protect environment files to be commit.
+*env
+
+#all java-jar-files should be downloaded and handled by the container
+*.jar
+
+#this file can be uploaded
+!fabric-api-0.170.1+26.4.1.jar
+
+#the example environment file can be commited.
+!.env.example
+
+server.properties
+
+/.idea/.gitignore
