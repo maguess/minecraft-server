@@ -29,9 +29,6 @@ replay_pid*
 #all java-jar-files should be downloaded and handled by the container
 *.jar
 
-#this file can be uploaded
-!fabric-api-0.170.1+26.4.1.jar
-
 #the example environment file can be commited.
 !.env.example
 

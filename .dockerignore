@@ -6,7 +6,6 @@
 *venv
 *.env
 .env.example
-data
 client
 
 *.md
