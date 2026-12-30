@@ -87,10 +87,10 @@ cp .env.example .env
 docker compose -f docker-compose.yaml up -d --build
 
 # you should see in the CLI with as follows after starting the server:
- ✔ Image minecraft-mc-server Built   5.6s
- ✔ Network minecraft_default Created 0.1s
- ✔ Volume minecraft_data     Created 0.0s
- ✔ Container mc-server       Started
+ ✔ Image my-mc-server-image:latest Built   5.6s
+ ✔ Network minecraft_default       Created 0.1s
+ ✔ Volume minecraft_data           Created 0.0s
+ ✔ Container mc-server             Started
 ```
 ### 4. Check server startup via docker compose:
 In order to check if the server has started or not. Use docker.
