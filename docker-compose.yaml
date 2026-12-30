@@ -14,7 +14,7 @@ services:
       # start the container with memory allocation defined in the .env file
       MEMORY: ${MC_MEMORY:-2G}
       # start the container with the end-user-license-agreement 'EULA' defined in the .env file
-      EULA: ${MC_EULA:-true}
+      EULA: ${MC_EULA:-false}
     ports:
       # start the container on the port defined in the .env file
       - ${MC_PORT:-8888}:25565
@@ -22,6 +22,7 @@ services:
       # The data volume is mounted at the 'minecraft-server' for persistence storage
       - data:/minecraft-server
       # persist the relative prepared '/data/server.properties' to the container into the path '/minecraft-server/'
+      # in order to start the server for the first time with the prepared properties
       - ./data/server.properties:/minecraft-server/server.properties
 volumes:
   #named volumes 'data' can be used in several services
