@@ -99,8 +99,8 @@ In order to check if the server has started or not. Use docker.
 docker compose ps
 
 # shows s list of running services
-# NAME         IMAGE                 COMMAND                  SERVICE     CREATED              STATUS              PORTS
-#mc-server     minecraft-mc-server   "/minecraft-server/e…"   mc-server   About a minute ago   Up About a minute   0.0.0.0:8888->25565/tcp, [::]:8888->25565/tcp
+# NAME         IMAGE                       COMMAND                  SERVICE     CREATED              STATUS              PORTS
+#mc-server     my-mc-server-image:latest   "/minecraft-server/e…"   mc-server   About a minute ago   Up About a minute   0.0.0.0:8888->25565/tcp, [::]:8888->25565/tcp
 docker compose logs mc-server
 # shows the logs of the running server, there you should see :
 #..
