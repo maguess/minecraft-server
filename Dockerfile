@@ -10,7 +10,7 @@ WORKDIR /minecraft-server
 # download the 'fabric-installer.jar' from the maven repository
 RUN curl -o fabric-installer.jar "https://maven.fabricmc.net/net/fabricmc/fabric-installer/2.0.0/fabric-installer-2.0.0.jar"
 
-# adapt the fabric-loader, fabric-installer an ethe minecraft-server version via: https://fabricmc.net/use/server/
+# adapt the fabric-loader, fabric-installer andt the minecraft-server version via: https://fabricmc.net/use/server/
 # see https://wiki.fabricmc.net/install
 # server: Used to create the required files for a Fabric server. Accepts all options, none are required:
 # -mcversion: Used to select the minecraft version, defaults to the latest stable version.
