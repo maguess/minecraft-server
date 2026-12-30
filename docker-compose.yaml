@@ -4,6 +4,7 @@ services:
   # the name of the docker compose service
   mc-server:
     # build the service from the project directory
+    image: my-mc-server-image:latest
     build: .
     # the name of the docker compose container
     # the image 'minecraft-mc-server' should be later built and seen in docker
