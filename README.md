@@ -5,6 +5,7 @@
 | Minecraft Server  | 26.4.1 | java |
 | Fabric-installer  | 2.0.0  | java |
 | Fabric-loader     | 0.20.1 | java |
+| Java-jre          | 27     | java |
 
 
 A lightweight, self-hosted Minecraft Fabric server, DIY containerized game server running on Docker container with 
@@ -204,13 +205,13 @@ back to [top](#table-of-contents)
   - `README.md`
 
 This repository builds a containerized Fabric Minecraft server directly on top of a lightweight Java base image, 
-avoiding bloated prebuilt server images. During the build, the fabric-installer is downloaded to install the target 
-Minecraft server version, and the fabric-api.jar mod is downloaded and placed into the mods directory. 
-The [Dockerfile](./Dockerfile) only handles building the image, while [entrypoint.sh](./entrypoint.sh) 
-takes care of runtime tasks like accepting the EULA and setting memory limits. Finally, the 
-[docker-compose.yaml](./docker-compose.yaml) configuration orchestrates the built image under the mc-server service, 
-binds it to port 8888, and maps a persistent Docker volume to preserve server configurations and world states 
-between container restarts.
+avoiding bloated prebuilt server images. During the build, The jre is downloaded from docker.io, then the 
+fabric-installer is downloaded to install the target Minecraft server version, and the 
+fabric-api.jar mod is downloaded and placed into the mods directory. The [Dockerfile](./Dockerfile) only handles 
+building the image, while [entrypoint.sh](./entrypoint.sh) takes care of runtime tasks like accepting the EULA and 
+setting memory limits. Finally, the [docker-compose.yaml](./docker-compose.yaml) configuration orchestrates the built 
+image under the mc-server service, binds it to port 8888, and maps a persistent Docker volume to preserve server 
+configurations and world states between container restarts.
 
 ## Explanation of the Additional-Files
 back to [top](#table-of-contents)
