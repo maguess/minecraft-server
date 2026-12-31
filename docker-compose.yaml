@@ -1,0 +1,29 @@
+# the name of the docker compose project
+name: minecraft
+services:
+  # the name of the docker compose service
+  mc-server:
+    # build the service from the project directory
+    image: my-mc-server-image:latest
+    build: .
+    # the name of the docker compose container
+    # the image 'minecraft-mc-server' should be later built and seen in docker
+    container_name: mc-server
+    restart: unless-stopped
+    environment:
+      # start the container with memory allocation defined in the .env file
+      MEMORY: ${MC_MEMORY:-2G}
+      # start the container with the end-user-license-agreement 'EULA' defined in the .env file
+      EULA: ${MC_EULA:-false}
+    ports:
+      # start the container on the port defined in the .env file
+      - ${MC_PORT:-8888}:25565
+    volumes:
+      # The data volume is mounted at the 'minecraft-server' for persistence storage
+      - data:/minecraft-server
+      # persist the relative prepared '/data/server.properties' to the container into the path '/minecraft-server/'
+      # in order to start the server for the first time with the prepared properties
+      - ./data/server.properties:/minecraft-server/server.properties
+volumes:
+  #named volumes 'data' can be used in several services
+  data:
